@@ -15,8 +15,7 @@ namespace MeshStatsViewer
     {
         public void OnLoad(UpdateSystem updateSystem)
         {
-            LogHelper.Init(Id, log);
-            LocaleHelper.Init(Id, Name, GetReplacements, AddLocale);
+            StarQHelper.Init(Id, Name, log, GetReplacements, AddLocale);
 
             m_Setting = new Setting(this);
             m_Setting.RegisterInOptionsUI();

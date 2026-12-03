@@ -1,14 +1,18 @@
+import mod from "mod.json";
+
 import { SelectedInfoSectionBase } from "cs2/bindings";
 import { FOCUS_AUTO } from "cs2/input";
 import * as l10n from "cs2/l10n";
 import { PanelFoldout, PanelSectionRow } from "cs2/ui";
-import { SIPSystem_NAME } from "index";
-import mod from "mod.json";
+
 import { MSVPanel } from "mods/MSVPanel";
-import { initTranslationService } from "shared/lang";
-import { GetSectionOpen, SetSectionOpen } from "shared/section";
 import { MeshStats } from "types/MeshStats";
 import { MeshViewerOptions } from "types/MeshViewerOptions";
+
+import { initTranslationService } from "shared/lang";
+import { GetSectionOpen, SetSectionOpen } from "shared/section";
+
+export const SIPSystem_NAME: string = `${mod.id}.Systems.SIPSystem`;
 
 interface SIPSystem extends SelectedInfoSectionBase {
   prefabName: string;

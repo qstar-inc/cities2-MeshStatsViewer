@@ -1,15 +1,16 @@
 import { Icon, PanelSectionRow, Tooltip } from "cs2/ui";
 import { Fragment } from "react";
+
+import { MeshStatData, MeshStats } from "types/MeshStats";
+import { MeshViewerOptions } from "types/MeshViewerOptions";
+import { View } from "types/View";
+import sipSectionStyle from "./SIPSection.module.scss";
+
 import { errorIcon, warningIcon } from "shared/icons";
 import { FindTranslation, localizedFloat2Number } from "shared/lang";
 import { infoRowModule } from "shared/style";
 import { Divider } from "shared/vanilla";
 import commonStyle from "styles/common.module.scss";
-import { MeshStatData, MeshStats } from "types/MeshStats";
-import { MeshViewerOptions } from "types/MeshViewerOptions";
-import { View } from "types/View";
-
-import sipSectionStyle from "./SIPSection.module.scss";
 
 interface MSVPanelProps {
   prefabName: string;

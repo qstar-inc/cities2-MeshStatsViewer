@@ -1,1 +1,1 @@
-- Minor bug hotfix.
+- [FIX] MSV section of SIP appearing in Primary tab instead of Customize tab in game patch 1.7.0f1.

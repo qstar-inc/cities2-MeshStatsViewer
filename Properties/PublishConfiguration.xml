@@ -1,3 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
 <Publish>
   <ModId Value="148970" />
   <DisplayName Value="Mesh Stats Viewer" />
@@ -22,7 +23,15 @@ Originally created at the request of MayorCheeks.
 ### Why are the tri counts shown in Blender is different from the one shown in the mod/game?
 There's two scenarios where the tri count can vary from what it is in the Blender models.
 1. Your model has glass/grass/window submeshes. When an asset is imported in-game, all submesh geometry is merged with the main geometry which is what the game/mod reports on.
-1. Your model has n-gons which are auto triangulated when exported, thus you don't see the final tris count.</LongDescription>
+1. Your model has n-gons which are auto triangulated when exported, thus you don't see the final tris count.
+
+# Socials
+In addition to the links attached on the sidebar, I'm available to contact in all of the following platforms.
+- [Paradox Forum](https://forum.paradoxplaza.com/forum/threads/1930389/)
+- Cities: Skylines Official Discord: [Thread](https://discord.com/channels/263634513861541888/1572158236788924446) | [Invitation](https://discord.com/citiesskylines)
+- Cities: Skylines Modding Discord: [Thread](https://discord.com/channels/1024242828114673724/1519761704991330435) | [Invitation](https://discord.gg/q3dzd4p5Hx)
+
+Build 1.1.2 published on 2026-12-02 15:26 UTC.</LongDescription>
   <Thumbnail Value="Properties/Thumbnail.png" />
   <Screenshot Value="Properties/Screenshot01.jpg" />
   <Screenshot Value="Properties/Screenshot02.jpg" />
@@ -33,15 +42,16 @@ There's two scenarios where the tri count can vary from what it is in the Blende
   <Screenshot Value="Properties/Screenshot07.jpg" />
   <Screenshot Value="Properties/Screenshot08.jpg" />
   <Tag Value="Code Mod" />
-  <ForumLink Value="https://forum.paradoxplaza.com/forum/threads/starq-mods-assets-projects-megathread.1930389/" />
-  <ModVersion Value="1.1.1" />
-  <GameVersion Value="1.6.2*" />
+  <ForumLink Value="" />
+  <ModVersion Value="1.1.2" />
+  <GameVersion Value="1.7.0*" />
   <Dependency Id="" />
   <RequiredDLC Value="" />
-  <ChangeLog>- Minor bug hotfix.</ChangeLog>
+  <ChangeLog>- [FIX] MSV section of SIP appearing in Primary tab instead of Customize tab in game patch 1.7.0f1.
+</ChangeLog>
   <ExternalLink Type="github" Url="https://github.com/qstar-inc/cities2-MeshStatsViewer" />
   <ExternalLink Type="discord" Url="https://discord.gg/U2PSjUzUuF" />
   <ExternalLink Type="buymeacoffee" Url="https://buymeacoffee.com/starq" />
   <ExternalLink Type="crowdin" Url="https://crowdin.com/project/starq-cities2" />
-  <AccessLevel Value="Public" />
+  
 </Publish>

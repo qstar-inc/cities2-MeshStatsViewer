@@ -164,3 +164,62 @@ namespace MeshStatsViewer.Systems
         }
     }
 }
+
+
+#region meshtest
+
+//try
+//{
+//    var ga = rp.geometryAsset;
+//    var gaMesh = ga.ObtainMeshes(true);
+
+//    var rpMesh = rp.ObtainMeshes();
+
+//    //WorldHelper.GetSystem<GeometryAssetLoadingSystem>().Update();
+//    //rp.
+//    if (!ga.data.IsValid)
+//    {
+//        LogHelper.SendLog("data isValid is false");
+//    }
+
+//    //for (int m = 0; m < ga.data.meshInfos.Length; m++)
+//    //{
+//    //    LogHelper.SendLog(
+//    //        $"{ga.data.meshCount}: {GeometryAsset.GetIndicesCount(ref ga.data, m)}"
+//    //    );
+//    //}
+
+//    //var surfaceAssets = rp.surfaceAssets.ToList();
+
+//    //foreach (var surfaceAsset in surfaceAssets)
+//    //{
+//    //    surfaceAsset.LoadProperties(surfaceAsset.hasVTSurfaceAsset);
+
+//    //    LogHelper.SendLog($"VT: {surfaceAsset.hasVTSurfaceAsset}");
+
+//    //    var t = surfaceAsset.vtSurfaceAsset;
+
+//    //    var m = t.Load();
+
+//    //    LogHelper.SendLog($"{m?.mainTexture?.width}");
+
+//    //foreach (var text in surfaceAsset.textures)
+//    //{
+//    //    //text.Value.LoadData();
+//    //    text.Value.Load(-1, TextureAsset.KeepOnCPU.Both);
+
+//    //    //var m = text.Value.Load<Texture2D>();
+
+//    //    File.WriteAllBytes(
+//    //        Path.Combine(Mod.DataDir, "~Temp", $"{rp.name}_{text.Key}"),
+//    //        text.Value.rawData.ToArray()
+//    //    );
+//    //}
+//    //}
+//}
+//catch (Exception ex)
+//{
+//    LogHelper.SendLog(ex);
+//}
+
+#endregion meshtest

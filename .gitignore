@@ -365,3 +365,5 @@ FodyWeavers.xsd
 # Custom
 /Library
 /Resources/Localization
+
+/.loc

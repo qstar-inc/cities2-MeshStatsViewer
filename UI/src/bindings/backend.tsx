@@ -1,5 +1,7 @@
-import { bindValue, ValueBinding } from "cs2/api";
 import mod from "mod.json";
+
+import { bindValue, ValueBinding } from "cs2/api";
+
 import { MeshStats } from "types/MeshStats";
 import { MeshViewerOptions } from "types/MeshViewerOptions";
 import { GetDefault } from "types/OptionsDefaults";

@@ -67,7 +67,9 @@ namespace MeshStatsViewer.Systems
         private void UpdateSelection()
         {
             PrefabBase prefabBase =
-                toolSystem.activePrefab ?? inspector.selectedObject as PrefabBase;
+                toolSystem.activePrefab != null
+                    ? toolSystem.activePrefab
+                    : inspector.selectedObject as PrefabBase;
 
             if (ReferenceEquals(prefabBase, lastPrefab))
                 return;
